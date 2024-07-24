@@ -7,74 +7,25 @@ Link to live version of game (Netlify): https://rpg-dragon-slayer.netlify.app/
 ## # HTML Structure
 The HTML file defines the structure of the game, including the game area, stats, controls, and various sections to display information dynamically.
 
-![html-structure](https://github.com/user-attachments/assets/dbfe5175-3996-47c2-8529-653e1c755597)
-
+![html-structure](https://github.com/user-attachments/assets/5ad3fa63-ac1d-4f1b-8d77-7d3dbde5803f)
 
 ### Elements
-* • Game Container (#game): Main container for the game.
-* • Stats (#stats): Displays the player's XP, health, and gold.
-* • Controls (#controls): Buttons for navigating different actions/locations.
-* • Monster Stats (#monsterStats): Displays the monster's name and health when fighting.
-* • Text Display (#text): Shows the game narrative and updates based on player actions.
+* Game Container (#game): Main container for the game.
+* Stats (#stats): Displays the player's XP, health, and gold.
+* Controls (#controls): Buttons for navigating different actions/locations.
+* Monster Stats (#monsterStats): Displays the monster's name and health when fighting.
+* Text Display (#text): Shows the game narrative and updates based on player actions.
 
 ## CSS Styling
 The CSS file (styles.css) defines the visual appearance of the game, including colors, fonts, and layout.
 
-* {
-  font-family: arial;
-  font-size: 15px;
-}
+![css-styling](https://github.com/user-attachments/assets/014599f4-044c-47d2-a47e-91fcd22a4658)
 
-body {
-  background-color: #0a0a23;
-}
-
-#text {
-  background-color: #0a0a23;
-  color: #ffffff;
-  padding: 10px;
-}
-
-#game {
-  max-width: 500px;
-  max-height: 400px;
-  background-color: #ffffff;
-  color: #ffffff;
-  margin: 30px auto 0px;
-  padding: 10px;
-}
-
-#controls,
-#stats {
-  border: 1px solid #0a0a23;
-  padding: 5px;
-  color: #0a0a23;
-}
-
-#monsterStats {
-  display: none;
-  border: 1px solid #0a0a23;
-  padding: 5px;
-  color: #ffffff;
-  background-color: #c70d0d;
-}
-
-.stat {
-  padding-right: 10px;
-}
-
-button {
-  cursor: pointer;
-  color: #0a0a23;
-  background-color: #feac32;
-  background-image: linear-gradient(#fecc4c, #ffac33);
-  border: 3px solid #feac32;
-}
 Styling Highlights
-* • Body: Dark background color to create a contrasting game area.
-* • Game Container (#game): Centered container with white background.
-* • Controls and Stats: Bordered sections to visually separate them from the game narrative.
-* • Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
+* Body: Dark background color to create a contrasting game area.
+* Game Container (#game): Centered container with white background.
+* Controls and Stats: Bordered sections to visually separate them from the game narrative (textbox).
+* Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
 
 ## JavaScript Functionality
 
