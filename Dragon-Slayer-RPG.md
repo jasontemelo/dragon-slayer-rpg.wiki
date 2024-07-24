@@ -6,6 +6,7 @@ Link to live version of game (Netlify): https://rpg-dragon-slayer.netlify.app/
 
 ## # HTML Structure
 The HTML file defines the structure of the game, including the game area, stats, controls, and various sections to display information dynamically.
+
 ![html-structure](https://github.com/user-attachments/assets/dbfe5175-3996-47c2-8529-653e1c755597)
 
 
