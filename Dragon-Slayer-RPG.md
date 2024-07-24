@@ -34,25 +34,11 @@ The JavaScript file (script.js) contains the game logic, including event handler
 ### Game Variables
 The let keyword is used to assign the variables in Dragon Slayer RPG because the values are dynamically reassigned as the game goes on.
 
-* let xp = 0;
-* let health = 100;
-* let gold = 50;
-* let currentWeapon = 0;
-* let fighting;
-* let monsterHealth;
-* let inventory = ["stick"];
+![js-game-variables](https://github.com/user-attachments/assets/665e035b-3bb5-49c9-9f88-963753c727f2)
 
 ### Element Selectors
-* const button1 = document.querySelector("#button1");
-* const button2 = document.querySelector("#button2");
-* const button3 = document.querySelector("#button3");
-* const text = document.querySelector("#text");
-* const xpText = document.querySelector("#xpText");
-* const healthText = document.querySelector("#healthText");
-* const goldText = document.querySelector("#goldText");
-* const monsterStats = document.querySelector("#monsterStats");
-* const monsterName = document.querySelector("#monsterName");
-* const monsterHealthText = document.querySelector("#monsterHealth");
+
+![js-element-selectors](https://github.com/user-attachments/assets/ab36ca41-7a77-431e-96bf-9c96cf9f8161)
 
 ## Game Data
 
