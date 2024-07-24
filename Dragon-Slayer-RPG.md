@@ -6,7 +6,8 @@ Link to live version of game (Netlify): https://rpg-dragon-slayer.netlify.app/
 
 ## # HTML Structure
 The HTML file defines the structure of the game, including the game area, stats, controls, and various sections to display information dynamically.
-![Dragon Slayer RPG - HTML code](https://www.dropbox.com/scl/fi/twz8ex7ly4y4d733461ll/html-structure.jpg?rlkey=xkmk7ajzkd4cwol2hi7cnp8dy&st=zcik6m40&dl=0)
+![html-structure](https://github.com/user-attachments/assets/dbfe5175-3996-47c2-8529-653e1c755597)
+
 
 ### Elements
 * • Game Container (#game): Main container for the game.
