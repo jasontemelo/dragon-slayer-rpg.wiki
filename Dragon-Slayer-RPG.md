@@ -43,321 +43,84 @@ The let keyword is used to assign the variables in Dragon Slayer RPG because the
 ## Game Data
 
 ### Weapons
-const weapons = [
-  { name: "stick", power: 5 },
-  { name: "dagger", power: 30 },
-  { name: "axe", power: 50 },
-  { name: "longsword", power: 100 },
-];
+
+![js-weapons](https://github.com/user-attachments/assets/ef29e11b-f2b8-4d5d-b096-ca7d9bfc40fe)
 
 ### Monsters
-> const monsters = [
->   {
->     name: "slime",
->     level: 2,
->     health: 15,
->   },
->   {
->     name: "fanged beast",
->     level: 8,
->     health: 60,
->   },
->   {
->     name: "dragon",
->     level: 20,
->     health: 300,
->   },
-> ];
 
-> ### Locations
-> Arrays that contain elements specific for each location.
+![js-monsters](https://github.com/user-attachments/assets/9830b8b6-43c8-4605-aa00-1839eff6f247)
 
-> const locations = [
->   {
->     name: "town square",
->     "button text": ["Go to shop", "Go to cave", "Fight dragon"],
->     "button functions": [goShop, goCave, fightDragon],
->     text: 'You are in the town square. You see a sign that says "Shop".',
->   },
->   {
->     name: "shop",
->     "button text": [
->       "Buy 10 health (10 gold)",
->       "Buy weapon (30 gold)",
->       "Go to town square",
->     ],
->     "button functions": [buyHealth, buyWeapon, goTown],
->     text: `You enter the shop. A man greets you and says "I sell weapons and health potions, come take a look!".`,
->   },
->   {
->     name: "cave",
->     "button text": ["Fight slime", "Fight fanged beast", "Go to town square"],
->     "button functions": [fightSlime, fightBeast, goTown],
->     text: "You enter the cave. You see some monsters.",
->   },
->   {
->     name: "fight",
->     "button text": ["Attack", "Dodge", "Run"],
->     "button functions": [attack, dodge, goTown],
->     text: "You are fighting a monster.",
->   },
->   {
->     name: "kill monster",
->     "button text": [
->       "Go to town square",
->       "Go to town square",
->       "Go to town square",
->     ],
->     "button functions": [goTown, goTown, easterEgg],
->     text: 'The monster screams "Argh!" as it dies. You gain experience points and find gold.',
->   },
->   {
->     name: "lose",
->     "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
->     "button functions": [restart, restart, restart],
->     text: "You die. &#x2620;",
->   },
->   {
->     name: "win",
->     "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
->     "button functions": [restart, restart, restart],
->     text: "You defeat the dragon! YOU WIN THE GAME! &#x1F389;",
->   },
->   {
->     name: "easter egg",
->     "button text": ["2", "8", "Go to town square?"],
->     "button functions": [pickTwo, pickEight, goTown],
->     text: "You find a secret game. Pick a number above. Ten numbers will be randomly chosen between 0 and 10. If the number you choose matches one of the random numbers, you win!",
->   },
-> ];
 
-> ### Button Initialization
-> Event listeners attached to buttons to initialize functionality.
+### Locations
+Arrays that contain elements specific for each location.
 
-> * button1.onclick = goShop;
-> * button2.onclick = goCave;
-> * button3.onclick = fightDragon;
+![js-locations-1-2-3-4](https://github.com/user-attachments/assets/4699b49a-36fb-4a17-84b6-38a29178d36c)
+
+![js-locations-5-6-7-8](https://github.com/user-attachments/assets/2452ca97-a05d-4203-9215-7f49172d6ad7)
 
 ### Functions
 
 ### Navigation and Updates
 Function for navigating between locations (town square, shop, cave, dragon).
 
-function update(location) {
-  monsterStats.style.display = "none";
-  button1.innerText = location["button text"][0];
-  button2.innerText = location["button text"][1];
-  button3.innerText = location["button text"][2];
-  button1.onclick = location["button functions"][0];
-  button2.onclick = location["button functions"][1];
-  button3.onclick = location["button functions"][2];
-  text.innerHTML = location.text;
-}
-
-function goTown() {
-  update(locations[0]);
-
-function goShop() {
-  update(locations[1]);
-}
-
-function goCave() {
-  update(locations[2]);
-}
+![js-update-location](https://github.com/user-attachments/assets/96e3730c-9fa3-45d5-ac70-20a13e049087)
 
 ### Shop Functions
 Functions for buying health in the shop.
 
-function buyHealth() {
-  if (gold >= 10) {
-    gold -= 10;
-    health += 10;
-    goldText.innerText = gold;
-    healthText.innerText = health;
-  } else {
-    text.innerText = `You do not have enough gold to buy health. \nThe shopkeeper says, "Next time, come back with enough gold!".`;
-  }
-}
+![js-buy-health](https://github.com/user-attachments/assets/7af7fe14-c045-4b19-b4af-41edc19c9a65)
 
 Function for buying weapons in the shop.
 
-function buyWeapon() {
-  if (currentWeapon < weapons.length - 1) {
-    if (gold >= 30) {
-      gold -= 30;
-      currentWeapon++;
-      goldText.innerText = gold;
-      let newWeapon = weapons[currentWeapon].name;
-      text.innerText = "You now have a " + newWeapon + ".";
-      inventory.push(newWeapon);
-      text.innerText += " In your inventory you have: " + inventory;
-    } else {
-      text.innerText = `You do not have enough gold to buy a weapon. \nThe shopkeeper says, "Come back when you have more gold!". `;
-    }
-  } else {
-    text.innerText = `"You already have the most powerful weapon!", the shopkeeper said. "I can buy some of your older weapons, if you want."`;
-    button2.innerText = "Sell weapon for 15 gold";
-    button2.onclick = sellWeapon;
-  }
-}
+![js-buy-weapon](https://github.com/user-attachments/assets/c18b6db3-af67-4fc1-bca6-33608b5d2c52)
 
 Function for selling weapons in the shop; available only if player has bought the most powerful weapon.
 
-function sellWeapon() {
-  if (inventory.length > 1) {
-    gold += 15;
-    goldText.innerText = gold;
-    let currentWeapon = inventory.shift();
-    text.innerText = "You sold a " + currentWeapon + ".";
-    text.innerText += " In your inventory you have: " + inventory;
-  } else {
-    text.innerText = `"Don't sell your only weapon!", said the shopkeeper. "You better keep that for your own safety."`;
-  }
-}
+![js-sell-weapon](https://github.com/user-attachments/assets/26c88fcc-8e6c-4c6f-8c0c-f277db136ad9)
 
 ### Combat Functions
 Function for initializing combat sequences with monsters.
 
-function fightSlime() {
-  fighting = 0;
-  goFight();
-}
-
-function fightBeast() {
-  fighting = 1;
-  goFight();
-}
-
-function fightDragon() {
-  fighting = 2;
-  goFight();
-}
-
-function goFight() {
-  update(locations[3]);
-  monsterHealth = monsters[fighting].health;
-  monsterStats.style.display = "block";
-  monsterName.innerText = monsters[fighting].name;
-  monsterHealthText.innerText = monsterHealth;
-}
+![js-fight-functions](https://github.com/user-attachments/assets/59f5720e-810c-4331-9e95-ea7574402abe)
 
 Functions for calculating if player attack hits monster and the amount of damage dealt based on currently equipped weapon.
 
-function attack() {
-  text.innerText = "The " + monsters[fighting].name + " attacks.";
-  text.innerText +=
-    " You attack it with your " + weapons[currentWeapon].name + ".";
-  health -= getMonsterAttackValue(monsters[fighting].level);
-  if (isMonsterHit()) {
-    monsterHealth -=
-      weapons[currentWeapon].power + Math.floor(Math.random() * xp) + 1;
-  } else {
-    text.innerText += " You miss.";
-  }
-  healthText.innerText = health;
-  monsterHealthText.innerText = monsterHealth;
-  if (health <= 0) {
-    lose();
-  } else if (monsterHealth <= 0) {
-    if (fighting === 2) {
-      winGame();
-    } else {
-      defeatMonster();
-    }
-  }
-  if (Math.random() <= 0.1 && inventory.length !== 1) {
-    text.innerText += " Your " + inventory.pop() + " breaks.";
-    currentWeapon--;
-  }
-}
+![js-attack-functions](https://github.com/user-attachments/assets/0eb469d9-04e6-4cd0-91e2-d86cb8cc7dfa)
 
 Function for calculating monster’s attack damage based on their level.
 
-function getMonsterAttackValue(level) {
-  const hit = level * 5 - Math.floor(Math.random() * xp);
-  console.log(hit);
-  return hit > 0 ? hit : 0;
-}
+![js-monster-attack-value](https://github.com/user-attachments/assets/4d5ec89d-588b-44fe-968e-1a7a721fdd95)
+
 
 Function for determining if monster is hit and damaged by player attack.
-function isMonsterHit() {
-  return Math.random() > 0.2 || health < 20;
-}
+
+![js-monster-hit](https://github.com/user-attachments/assets/908c0679-e6c8-41b9-8e2a-9781dafd5203)
 
 Function for evading a monster attack when choosing the “Dodge” button.
-function dodge() {
-  text.innerText = "You dodge the attack from the " + monsters[fighting].name;
-}
+
+![js-dodge](https://github.com/user-attachments/assets/a3257d19-fb53-477c-8093-899df26bf297)
 
 Function for calculating gold and XP rewards from defeating a monster.
-function defeatMonster() {
-  gold += Math.floor(monsters[fighting].level * 6.7);
-  xp += monsters[fighting].level;
-  goldText.innerText = gold;
-  xpText.innerText = xp;
-  update(locations[4]);
-}
+
+![js-defeat-monster](https://github.com/user-attachments/assets/7fd28a90-df92-459f-b90a-2c87ea857796)
 
 Functions that updated player location when winning or losing a fight.
-function lose() {
-  update(locations[5]);
-}
+
+![js-lose-function](https://github.com/user-attachments/assets/72958bdc-64af-4676-87b1-510d4cb25a96)
+
 If the player reaches zero Health, the game ends with a “You die” text message and the only buttons available are bound to the restart function.
-function winGame() {
-  update(locations[6]);
-}
+
+![js-win-function](https://github.com/user-attachments/assets/7c253c68-25bc-4efd-8392-86b76ce12f1d)
+
 If the player defeats the dragon, the game ends with the message "You defeat the dragon! YOU WIN THE GAME”. All the buttons available will then be bound to the restart function.
 
 ### Utility Functions
 Function for resetting the game to their default values.
 
-function restart() {
-  xp = 0;
-  health = 100;
-  gold = 50;
-  currentWeapon = 0;
-  inventory = ["stick"];
-  goldText.innerText = gold;
-  healthText.innerText = health;
-  xpText.innerText = xp;
-  goTown();
-}
+![js-restart-function](https://github.com/user-attachments/assets/13d3828c-61bc-415d-bda3-64f83aa284ae)
 
 Functions for initializing the secret (easter egg) event where the player can either win gold or lose health.
 
 The easter egg activates when you select one of the three “Return to town” buttons after defeating a monster. You will get to choose between two numbers, each one giving you either (a) 20 gold or (b) -10 health points. If you have exactly 10 health and receive the 10 damage from the easter egg, death condition applies and you lose. Otherwise, the game continues as usual.
 
-function easterEgg() {
-  update(locations[7]);
-}
-
-function pickTwo() {
-  pick(2);
-}
-
-function pickEight() {
-  pick(8);
-}
-
-function pick(guess) {
-  const numbers = [];
-  while (numbers.length < 10) {
-    numbers.push(Math.floor(Math.random() * 11));
-  }
-  text.innerText = "You picked " + guess + ". Here are the random numbers:\n";
-  for (let i = 0; i < 10; i++) {
-    text.innerText += numbers[i] + "\n";
-  }
-  if (numbers.includes(guess)) {
-    text.innerText += "Right! You win 20 gold!";
-    gold += 20;
-    goldText.innerText = gold;
-  } else {
-    text.innerText += "Wrong! You lose 10 health!";
-    health -= 10;
-    healthText.innerText = health;
-    if (health <= 0) {
-      lose();
-    }
-  }
-}
+![js-easter-egg-function](https://github.com/user-attachments/assets/82949d03-acb9-4121-88e7-83b6ea2837aa)
