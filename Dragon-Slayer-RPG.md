@@ -154,92 +154,92 @@ const weapons = [
 ];
 
 ### Monsters
-const monsters = [
-  {
-    name: "slime",
-    level: 2,
-    health: 15,
-  },
-  {
-    name: "fanged beast",
-    level: 8,
-    health: 60,
-  },
-  {
-    name: "dragon",
-    level: 20,
-    health: 300,
-  },
-];
+> const monsters = [
+>   {
+>     name: "slime",
+>     level: 2,
+>     health: 15,
+>   },
+>   {
+>     name: "fanged beast",
+>     level: 8,
+>     health: 60,
+>   },
+>   {
+>     name: "dragon",
+>     level: 20,
+>     health: 300,
+>   },
+> ];
 
-### Locations
-Arrays that contain elements specific for each location.
+> ### Locations
+> Arrays that contain elements specific for each location.
 
-const locations = [
-  {
-    name: "town square",
-    "button text": ["Go to shop", "Go to cave", "Fight dragon"],
-    "button functions": [goShop, goCave, fightDragon],
-    text: 'You are in the town square. You see a sign that says "Shop".',
-  },
-  {
-    name: "shop",
-    "button text": [
-      "Buy 10 health (10 gold)",
-      "Buy weapon (30 gold)",
-      "Go to town square",
-    ],
-    "button functions": [buyHealth, buyWeapon, goTown],
-    text: `You enter the shop. A man greets you and says "I sell weapons and health potions, come take a look!".`,
-  },
-  {
-    name: "cave",
-    "button text": ["Fight slime", "Fight fanged beast", "Go to town square"],
-    "button functions": [fightSlime, fightBeast, goTown],
-    text: "You enter the cave. You see some monsters.",
-  },
-  {
-    name: "fight",
-    "button text": ["Attack", "Dodge", "Run"],
-    "button functions": [attack, dodge, goTown],
-    text: "You are fighting a monster.",
-  },
-  {
-    name: "kill monster",
-    "button text": [
-      "Go to town square",
-      "Go to town square",
-      "Go to town square",
-    ],
-    "button functions": [goTown, goTown, easterEgg],
-    text: 'The monster screams "Argh!" as it dies. You gain experience points and find gold.',
-  },
-  {
-    name: "lose",
-    "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
-    "button functions": [restart, restart, restart],
-    text: "You die. &#x2620;",
-  },
-  {
-    name: "win",
-    "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
-    "button functions": [restart, restart, restart],
-    text: "You defeat the dragon! YOU WIN THE GAME! &#x1F389;",
-  },
-  {
-    name: "easter egg",
-    "button text": ["2", "8", "Go to town square?"],
-    "button functions": [pickTwo, pickEight, goTown],
-    text: "You find a secret game. Pick a number above. Ten numbers will be randomly chosen between 0 and 10. If the number you choose matches one of the random numbers, you win!",
-  },
-];
+> const locations = [
+>   {
+>     name: "town square",
+>     "button text": ["Go to shop", "Go to cave", "Fight dragon"],
+>     "button functions": [goShop, goCave, fightDragon],
+>     text: 'You are in the town square. You see a sign that says "Shop".',
+>   },
+>   {
+>     name: "shop",
+>     "button text": [
+>       "Buy 10 health (10 gold)",
+>       "Buy weapon (30 gold)",
+>       "Go to town square",
+>     ],
+>     "button functions": [buyHealth, buyWeapon, goTown],
+>     text: `You enter the shop. A man greets you and says "I sell weapons and health potions, come take a look!".`,
+>   },
+>   {
+>     name: "cave",
+>     "button text": ["Fight slime", "Fight fanged beast", "Go to town square"],
+>     "button functions": [fightSlime, fightBeast, goTown],
+>     text: "You enter the cave. You see some monsters.",
+>   },
+>   {
+>     name: "fight",
+>     "button text": ["Attack", "Dodge", "Run"],
+>     "button functions": [attack, dodge, goTown],
+>     text: "You are fighting a monster.",
+>   },
+>   {
+>     name: "kill monster",
+>     "button text": [
+>       "Go to town square",
+>       "Go to town square",
+>       "Go to town square",
+>     ],
+>     "button functions": [goTown, goTown, easterEgg],
+>     text: 'The monster screams "Argh!" as it dies. You gain experience points and find gold.',
+>   },
+>   {
+>     name: "lose",
+>     "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
+>     "button functions": [restart, restart, restart],
+>     text: "You die. &#x2620;",
+>   },
+>   {
+>     name: "win",
+>     "button text": ["REPLAY?", "REPLAY?", "REPLAY?"],
+>     "button functions": [restart, restart, restart],
+>     text: "You defeat the dragon! YOU WIN THE GAME! &#x1F389;",
+>   },
+>   {
+>     name: "easter egg",
+>     "button text": ["2", "8", "Go to town square?"],
+>     "button functions": [pickTwo, pickEight, goTown],
+>     text: "You find a secret game. Pick a number above. Ten numbers will be randomly chosen between 0 and 10. If the number you choose matches one of the random numbers, you win!",
+>   },
+> ];
 
-### Button Initialization
-Event listeners attached to buttons to initialize functionality.
+> ### Button Initialization
+> Event listeners attached to buttons to initialize functionality.
 
-* button1.onclick = goShop;
-* button2.onclick = goCave;
-* button3.onclick = fightDragon;
+> * button1.onclick = goShop;
+> * button2.onclick = goCave;
+> * button3.onclick = fightDragon;
 
 ### Functions
 
