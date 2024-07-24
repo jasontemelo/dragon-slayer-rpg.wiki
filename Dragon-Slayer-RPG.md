@@ -111,10 +111,10 @@ button {
   border: 3px solid #feac32;
 }
 Styling Highlights
-•	Body: Dark background color to create a contrasting game area.
-•	Game Container (#game): Centered container with white background.
-•	Controls and Stats: Bordered sections to visually separate them from the game narrative.
-•	Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
+• Body: Dark background color to create a contrasting game area.
+• Game Container (#game): Centered container with white background.
+• Controls and Stats: Bordered sections to visually separate them from the game narrative.
+• Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
 
 ## JavaScript Functionality
 
