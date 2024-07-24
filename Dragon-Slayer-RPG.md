@@ -51,11 +51,11 @@ Structure
 </html>
 
 ### Elements
-• Game Container (#game): Main container for the game.
-• Stats (#stats): Displays the player's XP, health, and gold.
-• Controls (#controls): Buttons for navigating different actions/locations.
-• Monster Stats (#monsterStats): Displays the monster's name and health when fighting.
-• Text Display (#text): Shows the game narrative and updates based on player actions.
+* • Game Container (#game): Main container for the game.
+* • Stats (#stats): Displays the player's XP, health, and gold.
+* • Controls (#controls): Buttons for navigating different actions/locations.
+* • Monster Stats (#monsterStats): Displays the monster's name and health when fighting.
+* • Text Display (#text): Shows the game narrative and updates based on player actions.
 
 ## CSS Styling
 The CSS file (styles.css) defines the visual appearance of the game, including colors, fonts, and layout.
@@ -111,10 +111,10 @@ button {
   border: 3px solid #feac32;
 }
 Styling Highlights
-• Body: Dark background color to create a contrasting game area.
-• Game Container (#game): Centered container with white background.
-• Controls and Stats: Bordered sections to visually separate them from the game narrative.
-• Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
+* • Body: Dark background color to create a contrasting game area.
+* • Game Container (#game): Centered container with white background.
+* • Controls and Stats: Bordered sections to visually separate them from the game narrative.
+* • Buttons: Styled with a gradient background and border to make them visually appealing and interactive.
 
 ## JavaScript Functionality
 
@@ -123,25 +123,25 @@ The JavaScript file (script.js) contains the game logic, including event handler
 ### Game Variables
 The let keyword is used to assign the variables in Dragon Slayer RPG because the values are dynamically reassigned as the game goes on.
 
-let xp = 0;
-let health = 100;
-let gold = 50;
-let currentWeapon = 0;
-let fighting;
-let monsterHealth;
-let inventory = ["stick"];
+* let xp = 0;
+* let health = 100;
+* let gold = 50;
+* let currentWeapon = 0;
+* let fighting;
+* let monsterHealth;
+* let inventory = ["stick"];
 
 ### Element Selectors
-const button1 = document.querySelector("#button1");
-const button2 = document.querySelector("#button2");
-const button3 = document.querySelector("#button3");
-const text = document.querySelector("#text");
-const xpText = document.querySelector("#xpText");
-const healthText = document.querySelector("#healthText");
-const goldText = document.querySelector("#goldText");
-const monsterStats = document.querySelector("#monsterStats");
-const monsterName = document.querySelector("#monsterName");
-const monsterHealthText = document.querySelector("#monsterHealth");
+* const button1 = document.querySelector("#button1");
+* const button2 = document.querySelector("#button2");
+* const button3 = document.querySelector("#button3");
+* const text = document.querySelector("#text");
+* const xpText = document.querySelector("#xpText");
+* const healthText = document.querySelector("#healthText");
+* const goldText = document.querySelector("#goldText");
+* const monsterStats = document.querySelector("#monsterStats");
+* const monsterName = document.querySelector("#monsterName");
+* const monsterHealthText = document.querySelector("#monsterHealth");
 
 ## Game Data
 
@@ -237,9 +237,9 @@ const locations = [
 ### Button Initialization
 Event listeners attached to buttons to initialize functionality.
 
-button1.onclick = goShop;
-button2.onclick = goCave;
-button3.onclick = fightDragon;
+* button1.onclick = goShop;
+* button2.onclick = goCave;
+* button3.onclick = fightDragon;
 
 ### Functions
 
