@@ -145,7 +145,7 @@ const monsterHealthText = document.querySelector("#monsterHealth");
 
 ## Game Data
 
-### ## Weapons
+### Weapons
 const weapons = [
   { name: "stick", power: 5 },
   { name: "dagger", power: 30 },
