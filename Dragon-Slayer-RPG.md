@@ -7,7 +7,49 @@ Link to live version of game (Netlify): https://rpg-dragon-slayer.netlify.app/
 ## # HTML Structure
 The HTML file defines the structure of the game, including the game area, stats, controls, and various sections to display information dynamically.
 
-![html-structure](https://github.com/user-attachments/assets/5ad3fa63-ac1d-4f1b-8d77-7d3dbde5803f)
+`<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Dragon Slayer RPG</title>
+  </head>
+  <body>
+    <div id="game">
+      <div id="stats">
+        <span class="stat"
+          >XP: <strong><span id="xpText">0</span></strong></span
+        >
+        <span class="stat"
+          >Health: <strong><span id="healthText">100</span></strong></span
+        >
+        <span class="stat"
+          >Gold: <strong><span id="goldText">50</span></strong></span
+        >
+      </div>
+      <div id="controls">
+        <button id="button1">Go to shop</button>
+        <button id="button2">Go to cave</button>
+        <button id="button3">Fight dragon</button>
+      </div>
+      <div id="monsterStats">
+        <span class="stat"
+          >Monster Name: <strong><span id="monsterName"></span></strong
+        ></span>
+        <span class="stat"
+          >Health: <strong><span id="monsterHealth"></span></strong
+        ></span>
+      </div>
+      <div id="text">
+        Welcome to Dragon Slayer. You must defeat the dragon that is preventing
+        people from leaving the town. You are in the town square. Where do you
+        want to go? Use the buttons above.
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
+`
 
 ### Elements
 * Game Container (#game): Main container for the game.
